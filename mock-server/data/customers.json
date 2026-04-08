@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "CUST001",
+    "first_name": "James",
+    "last_name": "Smith",
+    "email": "james.smith@example.com",
+    "phone": "+1-555-0101",
+    "address": "123 Main St, Springfield, IL 62701",
+    "date_of_birth": "1990-05-14",
+    "account_balance": 1500.50,
+    "created_at": "2023-01-15T08:30:00Z"
+  },
+  {
+    "customer_id": "CUST002",
+    "first_name": "Maria",
+    "last_name": "Garcia",
+    "email": "maria.garcia@example.com",
+    "phone": "+1-555-0102",
+    "address": "456 Elm St, Springfield, IL 62702",
+    "date_of_birth": "1985-08-22",
+    "account_balance": 2450.75,
+    "created_at": "2023-02-20T10:15:00Z"
+  },
+  {
+    "customer_id": "CUST003",
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1-555-0103",
+    "address": "789 Pine St, Springfield, IL 62703",
+    "date_of_birth": "1992-11-03",
+    "account_balance": 320.00,
+    "created_at": "2023-03-05T14:45:00Z"
+  },
+  {
+    "customer_id": "CUST004",
+    "first_name": "Linda",
+    "last_name": "Martinez",
+    "email": "linda.m@example.com",
+    "phone": "+1-555-0104",
+    "address": "159 Oak Ave, Springfield, IL 62704",
+    "date_of_birth": "1978-04-12",
+    "account_balance": 5430.20,
+    "created_at": "2023-04-12T09:20:00Z"
+  },
+  {
+    "customer_id": "CUST005",
+    "first_name": "Robert",
+    "last_name": "Johnson",
+    "email": "robert.j@example.com",
+    "phone": "+1-555-0105",
+    "address": "753 Maple Dr, Springfield, IL 62705",
+    "date_of_birth": "1989-12-30",
+    "account_balance": 105.50,
+    "created_at": "2023-05-18T16:10:00Z"
+  },
+  {
+    "customer_id": "CUST006",
+    "first_name": "Patricia",
+    "last_name": "Davis",
+    "email": "patricia.d@example.com",
+    "phone": "+1-555-0106",
+    "address": "246 Cedar Rd, Springfield, IL 62706",
+    "date_of_birth": "1995-07-08",
+    "account_balance": 8900.00,
+    "created_at": "2023-06-25T11:55:00Z"
+  },
+  {
+    "customer_id": "CUST007",
+    "first_name": "Michael",
+    "last_name": "Rodriguez",
+    "email": "michael.r@example.com",
+    "phone": "+1-555-0107",
+    "address": "135 Walnut St, Springfield, IL 62707",
+    "date_of_birth": "1982-02-18",
+    "account_balance": 450.25,
+    "created_at": "2023-07-04T13:40:00Z"
+  },
+  {
+    "customer_id": "CUST008",
+    "first_name": "Jennifer",
+    "last_name": "Wilson",
+    "email": "jennifer.w@example.com",
+    "phone": "+1-555-0108",
+    "address": "864 Birch Blvd, Springfield, IL 62708",
+    "date_of_birth": "1991-09-14",
+    "account_balance": 3210.80,
+    "created_at": "2023-08-11T15:25:00Z"
+  },
+  {
+    "customer_id": "CUST009",
+    "first_name": "William",
+    "last_name": "Hernandez",
+    "email": "william.h@example.com",
+    "phone": "+1-555-0109",
+    "address": "975 Ash Ln, Springfield, IL 62709",
+    "date_of_birth": "1975-11-26",
+    "account_balance": 10500.00,
+    "created_at": "2023-09-02T10:05:00Z"
+  },
+  {
+    "customer_id": "CUST010",
+    "first_name": "Elizabeth",
+    "last_name": "Moore",
+    "email": "elizabeth.m@example.com",
+    "phone": "+1-555-0110",
+    "address": "314 Cherry Ct, Springfield, IL 62710",
+    "date_of_birth": "1988-03-03",
+    "account_balance": 730.00,
+    "created_at": "2023-10-15T12:50:00Z"
+  },
+  {
+    "customer_id": "CUST011",
+    "first_name": "David",
+    "last_name": "Taylor",
+    "email": "david.t@example.com",
+    "phone": "+1-555-0111",
+    "address": "628 Spruce Way, Springfield, IL 62711",
+    "date_of_birth": "1993-06-17",
+    "account_balance": 1850.30,
+    "created_at": "2023-11-20T09:15:00Z"
+  },
+  {
+    "customer_id": "CUST012",
+    "first_name": "Susan",
+    "last_name": "Anderson",
+    "email": "susan.a@example.com",
+    "phone": "+1-555-0112",
+    "address": "472 Willow Pl, Springfield, IL 62712",
+    "date_of_birth": "1980-01-25",
+    "account_balance": 2600.90,
+    "created_at": "2023-12-05T14:30:00Z"
+  },
+  {
+    "customer_id": "CUST013",
+    "first_name": "Richard",
+    "last_name": "Thomas",
+    "email": "richard.t@example.com",
+    "phone": "+1-555-0113",
+    "address": "816 Poplar St, Springfield, IL 62713",
+    "date_of_birth": "1972-08-09",
+    "account_balance": 915.20,
+    "created_at": "2024-01-10T11:45:00Z"
+  },
+  {
+    "customer_id": "CUST014",
+    "first_name": "Jessica",
+    "last_name": "Jackson",
+    "email": "jessica.j@example.com",
+    "phone": "+1-555-0114",
+    "address": "539 Sycamore Dr, Springfield, IL 62714",
+    "date_of_birth": "1996-04-21",
+    "account_balance": 4320.50,
+    "created_at": "2024-02-14T10:20:00Z"
+  },
+  {
+    "customer_id": "CUST015",
+    "first_name": "Charles",
+    "last_name": "White",
+    "email": "charles.w@example.com",
+    "phone": "+1-555-0115",
+    "address": "258 Cypress Ave, Springfield, IL 62715",
+    "date_of_birth": "1984-10-10",
+    "account_balance": 5600.00,
+    "created_at": "2024-03-01T15:10:00Z"
+  },
+  {
+    "customer_id": "CUST016",
+    "first_name": "Sarah",
+    "last_name": "Harris",
+    "email": "sarah.h@example.com",
+    "phone": "+1-555-0116",
+    "address": "694 Aspen Rd, Springfield, IL 62716",
+    "date_of_birth": "1989-05-28",
+    "account_balance": 1120.75,
+    "created_at": "2024-03-15T09:40:00Z"
+  },
+  {
+    "customer_id": "CUST017",
+    "first_name": "Joseph",
+    "last_name": "Martin",
+    "email": "joseph.m@example.com",
+    "phone": "+1-555-0117",
+    "address": "371 Hickory Ln, Springfield, IL 62717",
+    "date_of_birth": "1977-12-19",
+    "account_balance": 8250.60,
+    "created_at": "2024-04-05T13:25:00Z"
+  },
+  {
+    "customer_id": "CUST018",
+    "first_name": "Karen",
+    "last_name": "Thompson",
+    "email": "karen.t@example.com",
+    "phone": "+1-555-0118",
+    "address": "942 Redwood Blvd, Springfield, IL 62718",
+    "date_of_birth": "1994-02-05",
+    "account_balance": 340.00,
+    "created_at": "2024-04-20T16:50:00Z"
+  },
+  {
+    "customer_id": "CUST019",
+    "first_name": "Thomas",
+    "last_name": "Garcia",
+    "email": "thomas.g@example.com",
+    "phone": "+1-555-0119",
+    "address": "153 Fir Ct, Springfield, IL 62719",
+    "date_of_birth": "1981-07-16",
+    "account_balance": 6700.25,
+    "created_at": "2024-05-10T11:15:00Z"
+  },
+  {
+    "customer_id": "CUST020",
+    "first_name": "Nancy",
+    "last_name": "Martinez",
+    "email": "nancy.m@example.com",
+    "phone": "+1-555-0120",
+    "address": "824 Chestnut Pl, Springfield, IL 62720",
+    "date_of_birth": "1986-09-29",
+    "account_balance": 2980.40,
+    "created_at": "2024-06-01T14:05:00Z"
+  }
+]
